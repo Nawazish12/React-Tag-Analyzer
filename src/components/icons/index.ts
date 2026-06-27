@@ -1,0 +1,5 @@
+export { GlobeIcon } from './GlobeIcon'
+export { ChartIcon } from './ChartIcon'
+export { SearchIcon } from './SearchIcon'
+export { SpinnerIcon } from './SpinnerIcon'
+export { TableIcon } from './TableIcon'
